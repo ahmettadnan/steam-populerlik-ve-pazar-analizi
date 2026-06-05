@@ -1,0 +1,68 @@
+================================================================
+       STEAM AI - PAZAR TAHMIN UYGULAMASI
+       CALISTIRMA REHBERI
+================================================================
+
+================================================================
+  YOL 1 - CIFT TIKLAYARAK CALISTIRMA
+================================================================
+
+  1. ZIP dosyasini bir klasore CIKARTIN.
+
+  2. Klasor icindeki "BASLAT.py" dosyasina CIFT TIKLAYIN.
+
+     Eger Notepad veya VS Code aciliyorsa:
+       - BASLAT.py dosyasina SAG TIK
+       - "Birlikte ac" -> "Python" sec
+       (Yoksa "Baska bir uygulama sec" -> Python'u bulun)
+
+  3. Acilan siyah pencereyi KAPATMAYIN.
+     Ilk acilista kutuphaneler kuruluyor (3-10 dakika surebilir).
+
+  4. Tarayici otomatik acilir: http://localhost:8501
+
+================================================================
+  YOL 2 - VS CODE / TERMINAL ILE CALISTIRMA
+================================================================
+
+  1. ZIP dosyasini bir klasore CIKARTIN.
+
+  2. VS Code'u acin:
+       File -> Open Folder -> "steamproje" klasorunu secin
+
+     Veya VS Code yoksa: klasor icinde bos yere SAG TIK
+     -> "Terminalde ac" / "PowerShell penceresini burada ac"
+
+  3. Terminali acin:
+       VS Code'da ust menude  Terminal -> New Terminal
+
+  4. Terminale asagidaki 2 komutu sirayla yazin (Enter ile):
+
+       pip install -r requirements.txt
+       python -m streamlit run app.py
+
+     (Ilk komut sadece ilk seferde gerekir, kutuphaneleri
+      indirir, 3-10 dakika surebilir.)
+     (NOT: "streamlit run app.py" yazarsaniz hata alabilirsiniz;
+      yukaridaki "python -m streamlit run app.py" sekli daha
+      guvenilirdir.)
+
+  5. Tarayici otomatik acilir: http://localhost:8501
+
+================================================================
+  KAPATMA
+================================================================
+
+Acilan siyah pencerede CTRL + C basin veya pencereyi kapatin.
+
+================================================================
+  NOTLAR
+================================================================
+
+- Internet baglantisi gereklidir (kutuphane indirme + AI sohbet).
+- Tahmin modeli (XGBoost) onceden egitilmistir, ek islem yok.
+- "AI Uzman Gorusu" sekmesi Llama 3 (Groq API) kullanir;
+  API anahtari proje icinde hazir gelir.
+- Tarayici otomatik acilmazsa: http://localhost:8501
+
+================================================================

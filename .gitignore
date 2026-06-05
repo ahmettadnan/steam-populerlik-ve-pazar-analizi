@@ -1,0 +1,30 @@
+# --- HASSAS BILGILER (KESINLIKLE GitHub'a YUKLENMEMELI) ---
+.streamlit/secrets.toml
+.env
+*.key
+
+# --- Python ---
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+env/
+.venv/
+*.egg-info/
+
+# --- IDE / Editor ---
+.vscode/
+.idea/
+*.swp
+.DS_Store
+Thumbs.db
+
+# --- Streamlit cache ---
+.streamlit/cache/
+
+# --- Buyuk model dosyalari (opsiyonel) ---
+# Asagidaki satirlari yorumdan cikarirsan, .pkl dosyalari da GitHub'a yuklenmez.
+# Hoca/baskasi GitHub'dan klonladiginda once `python save_model.py` calistirmasi gerekir.
+# *.pkl
